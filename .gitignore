@@ -1,0 +1,66 @@
+# Dependências
+node_modules/
+.pnpm-store/
+
+# Ambiente
+.env
+.env.local
+.env.development
+.env.production
+.env.*.local
+
+# Next/Build/Vite
+.next/
+out/
+dist/
+build/
+.turbo/
+.vite/
+
+# Cache
+.cache/
+*.tmp
+*.temp
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Arquivos internos / testes / rascunhos
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.bmp
+pasted_content.txt
+pasted_content_2.txt
+
+# Seus arquivos de documentação interna
+COMO_*.md
+CONFIGURACAO_*.md
+CORRE*.md
+DIAGNOSTICO.md
+INICIO*.md
+INSTALACAO*.md
+INSTRUCOES*.md
+MODO_LOCAL*.md
+NOVAS*.md
+QUICKSTART.md
+SOLUCAO*.md
+VALIDATION.md
+WINDOWS*.md
+SUAS_CONFIGURACOES.txt
+ULTIMO_PASSO.md
+
+# Drizzle
+drizzle/*.sqlite
+drizzle/migrations/.snapshots/
+
+# TS build output
+server/**/*.js
+server/**/*.js.map
